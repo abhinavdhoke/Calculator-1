@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        html, body 
+        {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+        }
+
+        #back 
+        {
+            padding: 0px;
+            margin: 0px;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            height: 100%;
+            width: 100%;
+            margin: 0;
+            background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20250415/pngtree-blue-stage-with-gentle-ambient-light-image_17195155.jpg);
+        }
+
+        #box {
+            background-image: url(https://r1.ilikewallpaper.net/iphone-12-pro-max-wallpapers/download-120398/inter-milan.jpg);
+            border-color: black;
+            border-width: 10px;
+            background-color: rgb(196, 196, 196);
+            width: 300px;
+            border-color: rgb(0, 0, 0);
+            padding: 10px;
+            padding-top: 50px;
+            padding-left: 30px;
+            margin: auto;
+            box-shadow: 20px 17px 50px rgb(0, 0, 0);
+            border-radius: 20px;
+            
+        }
+
+        #ansbox 
+        {
+            border-radius: 10px;
+            padding-left: 15px;
+            width: 255px;
+            height: 70px;
+            box-shadow: 5px 5px rgb(91, 91, 91);
+            font-size: 40px;
+            color: rgb(0, 0, 0);
+        }
+
+        button {
+            
+            box-shadow: 5px 5px;
+            border-width: 5px;
+            border-style: groove;
+            border-radius: 10px;
+            border-color: rgb(126, 216, 255);
+            width: 60px;
+            height: 50px;
+            color: rgb(0, 0, 0);
+            font-size: 30px;
+            margin: 15px;
+        }
+    </style>
+
+    <script>
+        
+        function backdel() {
+        let input = document.getElementById("ansbox");
+        input.value = input.value.slice(0, -1);
+        input.focus();
+}
+
+        // function backdel() {
+        //     let txtval = document.getElementById("ansbox").value;
+        //     let myval = txtval.slice(0, txtval.lenght-1);
+        //     document.getElementById("ansbox").value = myval;
+        // document.getElementById("ansbox").focus();
+        // }
+    </script>
+</head>
+
+<body>
+<div id="back">
+    
+    <div id="box">
+        <input type=text id="ansbox">
+        <button onclick="document.getElementById('ansbox').value+=1">1</button>
+        <button onclick="document.getElementById('ansbox').value+=2">2</button>
+        <button onclick="document.getElementById('ansbox').value+=3">3</button>
+        <button onclick="document.getElementById('ansbox').value+=4">4</button>
+        <button onclick="document.getElementById('ansbox').value+=5">5</button>
+        <button onclick="document.getElementById('ansbox').value+=6">6</button>
+        <button onclick="document.getElementById('ansbox').value+=7">7</button>
+        <button onclick="document.getElementById('ansbox').value+=8">8</button>
+        <button onclick="document.getElementById('ansbox').value+=9">9</button>
+        <button onclick="document.getElementById('ansbox').value+=0">0</button>
+        <button onclick="document.getElementById('ansbox').value=eval(document.getElementById('ansbox').value)">=</button>
+        <button onclick="document.getElementById('ansbox').value+='00'">00</button>
+        <button onclick="document.getElementById('ansbox').value+='+'">+</button>
+        <button onclick="document.getElementById('ansbox').value+='-'">-</button>
+        <button onclick="document.getElementById('ansbox').value+='*'">*</button>
+        <button onclick="document.getElementById('ansbox').value+='/'">/</button>
+        <button onclick="document.getElementById('ansbox').value=''">AC</button>
+        <button onclick="backdel()">X</button>
+        
+    </div>
+</div>
+</body>
+
+</html> 
